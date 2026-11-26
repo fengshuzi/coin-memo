@@ -3435,6 +3435,7 @@ const ACCOUNTING_STATS_VIEW = 'coin-memo-stats-view';
 // 分类颜色（主视图与统计视图共用）
 const CATEGORY_COLORS: Record<string, string> = {
     '餐饮': '#dc3545',    // 红色
+    '水果': '#65a30d',    // 绿色
     '交通': '#007bff',    // 蓝色
     '娱乐': '#6f42c1',    // 紫色
     '购物': '#fd7e14',    // 橙色
@@ -5105,6 +5106,7 @@ export default class AccountingPlugin extends Plugin {
             categories: {
                 "sr": "收入",
                 "cy": "餐饮",
+                "sg": "水果",
                 "jt": "交通出行",
                 "gw": "购物",
                 "dk": "贷款",
